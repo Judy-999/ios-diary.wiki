@@ -143,3 +143,7 @@ private lazy var persistentContainer: NSPersistentContainer = {
 }()
 ```
 <br>
+
+
+따라서 프레임워크 프로젝트의 Bundle identifier를 통해 프로젝트가 아닌 프레임워크 내부의 데이터 모델을 찾는 코드로 변경하여 해결했습니다.
+<br><br>
